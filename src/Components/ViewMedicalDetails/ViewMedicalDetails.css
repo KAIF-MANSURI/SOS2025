@@ -1,0 +1,774 @@
+/* Modern View Medical News Details Styles */
+.view-medical-news-container {
+	min-height: 100vh;
+	width: 100%;
+	background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+	padding: 2rem;
+	margin-top: 5rem;
+	animation: fadeInUp 0.5s ease-out;
+}
+
+/* Header */
+.page-header {
+	background: white;
+	border-radius: 16px;
+	padding: 2rem;
+	margin-bottom: 2rem;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+	border: 1px solid #e2e8f0;
+}
+
+.header-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	margin-bottom: 1.5rem;
+}
+
+.header-left {
+	display: flex;
+	align-items: flex-start;
+	gap: 1rem;
+}
+
+.back-button {
+	background: #f1f5f9;
+	border: 2px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 0.75rem;
+	color: #64748b;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.back-button:hover {
+	background: #e2e8f0;
+	border-color: #cbd5e1;
+	transform: translateY(-1px);
+}
+
+.back-button:focus {
+	outline: 2px solid #667eea;
+	outline-offset: 2px;
+}
+
+.header-text {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.page-title-view-medical-news {
+	font-size: 2rem;
+	font-weight: 700;
+	color: #1e293b;
+	margin: 0;
+	background: linear-gradient(135deg, #667eea, #764ba2);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+.page-subtitle {
+	font-size: 1rem;
+	color: #64748b;
+	margin: 0;
+	font-weight: 400;
+}
+
+.header-badge {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.75rem 1.5rem;
+	background: linear-gradient(135deg, #10b981, #059669);
+	color: white;
+	border-radius: 12px;
+	font-size: 0.875rem;
+	font-weight: 600;
+	box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 1rem;
+	background: #f8fafc;
+	border-radius: 12px;
+	border: 1px solid #e2e8f0;
+}
+
+.breadcrumb-item {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	color: #64748b;
+	text-decoration: none;
+	font-size: 0.875rem;
+	font-weight: 500;
+	transition: color 0.2s ease;
+}
+
+.breadcrumb-item:hover {
+	color: #475569;
+}
+
+.breadcrumb-item.active {
+	color: #667eea;
+	font-weight: 600;
+}
+
+.breadcrumb-separator {
+	color: #cbd5e1;
+}
+
+/* Main Content */
+.main-content {
+	background: white;
+	border-radius: 16px;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+	border: 1px solid #e2e8f0;
+	overflow: hidden;
+}
+
+.medical-news-details {
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+/* Details Sections */
+.details-section {
+	padding: 2rem;
+	border: 2px solid #f1f5f9;
+	border-radius: 16px;
+	background: #fafbfc;
+	transition: all 0.3s ease;
+}
+
+.details-section:hover {
+	border-color: #e2e8f0;
+	background: white;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.section-header {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: 2rem;
+	padding-bottom: 1rem;
+	border-bottom: 2px solid #f1f5f9;
+}
+
+.section-icon {
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.section-icon.image {
+	background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.section-icon.metadata {
+	background: linear-gradient(135deg, #ec4899, #db2777);
+}
+
+.section-icon.url {
+	background: linear-gradient(135deg, #06b6d4, #0891b2);
+}
+
+.section-icon.english {
+	background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.section-icon.romanian {
+	background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.section-title {
+	flex: 1;
+}
+
+.section-title h3 {
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: #1e293b;
+	margin: 0 0 0.25rem 0;
+}
+
+.section-title p {
+	font-size: 0.875rem;
+	color: #64748b;
+	margin: 0;
+}
+
+.language-badge {
+	padding: 0.5rem 1rem;
+	border-radius: 8px;
+	font-size: 0.75rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	transition: all 0.2s ease;
+}
+
+.language-badge.english {
+	background: #dbeafe;
+	color: #1d4ed8;
+}
+
+.language-badge.romanian {
+	background: #fef3c7;
+	color: #d97706;
+}
+
+/* Image Section */
+.image-section {
+	position: relative;
+}
+
+.image-preview-container {
+	position: relative;
+	border-radius: 12px;
+	overflow: hidden;
+	background: #f8fafc;
+	border: 2px solid #e2e8f0;
+	min-height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.image-loading {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	color: #64748b;
+}
+
+.image-loading span {
+	font-size: 0.875rem;
+	font-weight: 500;
+}
+
+.news-image {
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+	transition: all 0.3s ease;
+	opacity: 0;
+}
+
+.news-image.loaded {
+	opacity: 1;
+}
+
+/* Metadata Section */
+.metadata-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 1.5rem;
+}
+
+.metadata-item {
+	background: white;
+	border-radius: 12px;
+	padding: 1.5rem;
+	border: 2px solid #e2e8f0;
+	transition: all 0.2s ease;
+}
+
+.metadata-item:hover {
+	border-color: #cbd5e1;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.metadata-item.full-width {
+	grid-column: 1 / -1;
+}
+
+.metadata-label {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin-bottom: 0.75rem;
+	color: #64748b;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
+.metadata-value {
+	color: #1e293b;
+	font-weight: 500;
+}
+
+.category-badge {
+	background: linear-gradient(135deg, #ec4899, #db2777);
+	color: white;
+	padding: 0.5rem 1rem;
+	border-radius: 8px;
+	font-size: 0.875rem;
+	font-weight: 600;
+	display: inline-block;
+}
+
+.tags-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.tag-badge {
+	background: #f1f5f9;
+	color: #475569;
+	padding: 0.25rem 0.75rem;
+	border-radius: 6px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	border: 1px solid #e2e8f0;
+}
+
+/* URL Section */
+.url-content {
+	background: white;
+	border-radius: 12px;
+	padding: 1.5rem;
+	border: 2px solid #e2e8f0;
+}
+
+.url-display {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	padding: 1rem;
+	background: #f8fafc;
+	border-radius: 12px;
+	border: 1px solid #e2e8f0;
+}
+
+.url-icon {
+	color: #06b6d4;
+	background: rgba(6, 182, 212, 0.1);
+	padding: 0.5rem;
+	border-radius: 8px;
+}
+
+.url-text {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}
+
+.url-label {
+	font-size: 0.75rem;
+	font-weight: 600;
+	color: #64748b;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.url-link {
+	color: #06b6d4;
+	text-decoration: none;
+	font-weight: 500;
+	font-size: 0.875rem;
+	transition: color 0.2s ease;
+	word-break: break-all;
+}
+
+.url-link:hover {
+	color: #0891b2;
+	text-decoration: underline;
+}
+
+.open-url-btn {
+	background: #06b6d4;
+	color: white;
+	border: none;
+	border-radius: 8px;
+	padding: 0.5rem;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.open-url-btn:hover {
+	background: #0891b2;
+	transform: translateY(-1px);
+}
+
+.open-url-btn:focus {
+	outline: 2px solid #06b6d4;
+	outline-offset: 2px;
+}
+
+/* Content Sections */
+.content-sections {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2rem;
+}
+
+.content-section {
+	height: fit-content;
+}
+
+.content-body {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.content-field {
+	background: white;
+	border-radius: 12px;
+	padding: 1.5rem;
+	border: 2px solid #e2e8f0;
+	transition: all 0.2s ease;
+}
+
+.content-field:hover {
+	border-color: #cbd5e1;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.field-label {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin-bottom: 0.75rem;
+	color: #64748b;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
+.field-content {
+	color: #1e293b;
+}
+
+.content-title {
+	font-size: 1.125rem;
+	font-weight: 600;
+	color: #1e293b;
+	margin: 0;
+	line-height: 1.5;
+}
+
+.content-description {
+	font-size: 0.875rem;
+	color: #475569;
+	line-height: 1.6;
+	margin: 0;
+}
+
+.content-full {
+	font-size: 0.875rem;
+	color: #374151;
+	line-height: 1.7;
+	white-space: pre-wrap;
+	background: #f8fafc;
+	padding: 1rem;
+	border-radius: 8px;
+	border: 1px solid #e2e8f0;
+	max-height: 300px;
+	overflow-y: auto;
+}
+
+/* Actions */
+.details-actions {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-top: 2rem;
+	border-top: 2px solid #f1f5f9;
+	margin-top: 2rem;
+	gap: 1rem;
+}
+
+.btn-secondary {
+	padding: 0.875rem 2rem;
+	border: 2px solid #e5e7eb;
+	border-radius: 12px;
+	background: white;
+	color: #374151;
+	font-size: 0.875rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	text-decoration: none;
+}
+
+.btn-secondary:hover {
+	background: #f9fafb;
+	border-color: #d1d5db;
+	transform: translateY(-1px);
+}
+
+.btn-secondary:focus {
+	outline: 2px solid #667eea;
+	outline-offset: 2px;
+}
+
+.btn-primary {
+	padding: 0.875rem 2rem;
+	border: none;
+	border-radius: 12px;
+	background: linear-gradient(135deg, #667eea, #764ba2);
+	color: white;
+	font-size: 0.875rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 16px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:focus {
+	outline: 2px solid #667eea;
+	outline-offset: 2px;
+}
+
+/* Loading States */
+.loading-spinner {
+	animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.loading-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 2000;
+}
+
+.loading-content {
+	background: white;
+	border-radius: 16px;
+	padding: 3rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5rem;
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+	text-align: center;
+}
+
+.loading-content h3 {
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: #1e293b;
+	margin: 0;
+}
+
+.loading-content p {
+	font-size: 0.875rem;
+	color: #64748b;
+	margin: 0;
+}
+
+/* Animation for page entrance */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+	.content-sections {
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+	}
+
+	.metadata-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.details-actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.btn-secondary,
+	.btn-primary {
+		width: 100%;
+		justify-content: center;
+	}
+}
+
+@media (max-width: 768px) {
+	.view-medical-news-container {
+		padding: 1rem;
+	}
+
+	.page-header {
+		padding: 1.5rem;
+	}
+
+	.header-content {
+		flex-direction: column;
+		gap: 1rem;
+	}
+
+	.header-left {
+		width: 100%;
+	}
+
+	.page-title-view-medical-news {
+		font-size: 1.5rem;
+	}
+
+	.medical-news-details {
+		padding: 1.5rem;
+	}
+
+	.details-section {
+		padding: 1.5rem;
+	}
+
+	.section-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+
+	.news-image {
+		height: 250px;
+	}
+
+	.url-display {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+
+	.url-text {
+		width: 100%;
+	}
+
+	.metadata-item {
+		padding: 1rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.breadcrumb {
+		flex-wrap: wrap;
+		gap: 0.25rem;
+	}
+
+	.breadcrumb-item span {
+		display: none;
+	}
+
+	.header-badge {
+		display: none;
+	}
+
+	.news-image {
+		height: 200px;
+	}
+
+	.content-field {
+		padding: 1rem;
+	}
+
+	.details-actions {
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.tags-container {
+		gap: 0.25rem;
+	}
+
+	.tag-badge {
+		font-size: 0.625rem;
+		padding: 0.25rem 0.5rem;
+	}
+}
+
+/* Hover effects for better UX */
+.section-header:hover .language-badge.english {
+	background: #bfdbfe;
+}
+
+.section-header:hover .language-badge.romanian {
+	background: #fde68a;
+}
+
+/* Accessibility improvements */
+.back-button:focus,
+.btn-secondary:focus,
+.btn-primary:focus,
+.open-url-btn:focus {
+	outline: 2px solid #667eea;
+	outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+	.view-medical-news-container {
+		background: white;
+		padding: 0;
+		margin: 0;
+	}
+
+	.details-actions,
+	.back-button,
+	.header-badge {
+		display: none;
+	}
+
+	.details-section {
+		border: 1px solid #e2e8f0;
+		break-inside: avoid;
+	}
+}

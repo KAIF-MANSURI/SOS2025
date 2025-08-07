@@ -1,0 +1,646 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+.otp_main_container {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	overflow: hidden;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	background-size: 400% 400%;
+	animation: otpGradientShift 15s ease infinite;
+	font-family: "Inter", sans-serif;
+}
+
+@keyframes otpGradientShift {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+.otp_background_overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: radial-gradient(
+			circle at 20% 80%,
+			rgba(120, 119, 198, 0.3) 0%,
+			transparent 50%
+		),
+		radial-gradient(
+			circle at 80% 20%,
+			rgba(255, 119, 198, 0.3) 0%,
+			transparent 50%
+		),
+		radial-gradient(
+			circle at 40% 40%,
+			rgba(120, 219, 255, 0.2) 0%,
+			transparent 50%
+		);
+	z-index: 1;
+}
+
+.otp_floating_shapes {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 2;
+	pointer-events: none;
+}
+
+.otp_shape {
+	position: absolute;
+	border-radius: 50%;
+	background: linear-gradient(
+		45deg,
+		rgba(255, 255, 255, 0.1),
+		rgba(255, 255, 255, 0.05)
+	);
+	backdrop-filter: blur(10px);
+	animation: otpFloat 20s infinite ease-in-out;
+}
+
+.otp_shape-1 {
+	width: 300px;
+	height: 300px;
+	top: 10%;
+	left: 10%;
+	animation-delay: 0s;
+}
+
+.otp_shape-2 {
+	width: 200px;
+	height: 200px;
+	top: 60%;
+	right: 15%;
+	animation-delay: -5s;
+}
+
+.otp_shape-3 {
+	width: 150px;
+	height: 150px;
+	bottom: 20%;
+	left: 20%;
+	animation-delay: -10s;
+}
+
+.otp_shape-4 {
+	width: 100px;
+	height: 100px;
+	top: 30%;
+	right: 40%;
+	animation-delay: -15s;
+}
+
+@keyframes otpFloat {
+	0%,
+	100% {
+		transform: translateY(0px) rotate(0deg);
+	}
+	25% {
+		transform: translateY(-20px) rotate(90deg);
+	}
+	50% {
+		transform: translateY(-40px) rotate(180deg);
+	}
+	75% {
+		transform: translateY(-20px) rotate(270deg);
+	}
+}
+
+.otp_wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	max-width: 550px;
+	z-index: 10;
+	position: relative;
+}
+
+.otp_card_modern {
+	width: 100%;
+	background: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(20px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 24px;
+	padding: 3rem 2.5rem;
+	position: relative;
+	box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25),
+		0 0 0 1px rgba(255, 255, 255, 0.1);
+	transition: all 0.3s ease;
+	overflow: hidden;
+}
+
+.otp_card_modern:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 32px 64px -12px rgba(0, 0, 0, 0.35),
+		0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+
+.otp_card_glow {
+	position: absolute;
+	top: -50%;
+	left: -50%;
+	width: 200%;
+	height: 200%;
+	background: conic-gradient(
+		from 0deg,
+		transparent,
+		rgba(255, 255, 255, 0.1),
+		transparent,
+		rgba(255, 255, 255, 0.1),
+		transparent
+	);
+	animation: otpRotate 10s linear infinite;
+	z-index: -1;
+}
+
+@keyframes otpRotate {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.otp_back_button_container {
+	margin-bottom: 1.5rem;
+}
+
+.otp_back_button {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	background: rgba(255, 255, 255, 0.1);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 8px;
+	padding: 0.75rem 1rem;
+	color: rgba(255, 255, 255, 0.8);
+	font-size: 0.9rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	backdrop-filter: blur(10px);
+}
+
+.otp_back_button:hover {
+	background: rgba(255, 255, 255, 0.15);
+	border-color: rgba(255, 255, 255, 0.3);
+	color: #ffffff;
+	transform: translateX(-2px);
+}
+
+.otp_logo_section {
+	text-align: center;
+	margin-bottom: 2rem;
+}
+
+.otp_logo_container {
+	display: inline-block;
+	position: relative;
+	padding: 1rem;
+	border-radius: 16px;
+	background: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(10px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.otp_logo_image {
+	max-width: 180px;
+	height: auto;
+	object-fit: contain;
+	filter: brightness(1.1) contrast(1.1);
+}
+
+.otp_header_section {
+	text-align: center;
+	margin-bottom: 2.5rem;
+}
+
+.otp_shield_container {
+	margin-bottom: 1rem;
+}
+
+.otp_shield_icon {
+	font-size: 3rem;
+	color: #10b981;
+	filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.3));
+	animation: otpShieldPulse 2s ease-in-out infinite;
+}
+
+@keyframes otpShieldPulse {
+	0%,
+	100% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.05);
+	}
+}
+
+.otp_title {
+	font-size: 2rem;
+	font-weight: 700;
+	color: #ffffff;
+	margin-bottom: 0.5rem;
+	text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	letter-spacing: -0.025em;
+}
+
+.otp_subtitle {
+	font-size: 1rem;
+	color: rgba(255, 255, 255, 0.8);
+	font-weight: 400;
+	letter-spacing: 0.025em;
+	line-height: 1.5;
+	max-width: 400px;
+	margin: 0 auto;
+}
+
+.otp_form_container {
+	width: 100%;
+}
+
+.otp_form {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	align-items: center;
+}
+
+.otp_inputs_container {
+	display: flex;
+	gap: 0.75rem;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.otp_input {
+	width: 3.5rem;
+	height: 3.5rem;
+	background: rgba(255, 255, 255, 0.1);
+	border: 2px solid rgba(255, 255, 255, 0.2);
+	border-radius: 12px;
+	text-align: center;
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: #ffffff;
+	transition: all 0.3s ease;
+	backdrop-filter: blur(10px);
+	outline: none;
+}
+
+.otp_input:hover {
+	border-color: rgba(255, 255, 255, 0.3);
+	background: rgba(255, 255, 255, 0.15);
+}
+
+.otp_input.focused {
+	border-color: #667eea;
+	background: rgba(255, 255, 255, 0.2);
+	box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+	transform: scale(1.05);
+}
+
+.otp_input.has_value {
+	border-color: #10b981;
+	background: rgba(16, 185, 129, 0.1);
+	color: #ffffff;
+}
+
+.otp_timer_container {
+	text-align: center;
+	margin-top: -1rem;
+}
+
+.otp_timer_text {
+	color: rgba(255, 255, 255, 0.8);
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+
+.otp_timer {
+	color: #667eea;
+	font-weight: 600;
+	font-family: "Courier New", monospace;
+}
+
+.otp_resend_button {
+	background: rgba(255, 255, 255, 0.1);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 8px;
+	padding: 0.75rem 1.5rem;
+	color: rgba(255, 255, 255, 0.8);
+	font-size: 0.9rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	backdrop-filter: blur(10px);
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.otp_resend_button:hover:not(:disabled) {
+	background: rgba(255, 255, 255, 0.15);
+	border-color: rgba(255, 255, 255, 0.3);
+	color: #ffffff;
+	transform: translateY(-1px);
+}
+
+.otp_resend_button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.otp_resend_spinner {
+	width: 1rem;
+	height: 1rem;
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-top: 2px solid #ffffff;
+	border-radius: 50%;
+	animation: otpSpin 1s linear infinite;
+}
+
+.otp_submit_button {
+	width: 100%;
+	height: 3.5rem;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	border: none;
+	border-radius: 12px;
+	color: #ffffff;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	transition: all 0.3s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.otp_submit_button:hover:not(:disabled) {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.otp_submit_button:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.otp_submit_button:disabled {
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+
+.otp_submit_button::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(
+		90deg,
+		transparent,
+		rgba(255, 255, 255, 0.2),
+		transparent
+	);
+	transition: left 0.5s ease;
+}
+
+.otp_submit_button:hover:not(:disabled)::before {
+	left: 100%;
+}
+
+.otp_button_spinner {
+	width: 1.25rem;
+	height: 1.25rem;
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-top: 2px solid #ffffff;
+	border-radius: 50%;
+	animation: otpSpin 1s linear infinite;
+}
+
+@keyframes otpSpin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.otp_success_animation_container {
+	text-align: center;
+	padding: 2rem 0;
+}
+
+.otp_success_checkmark {
+	width: 80px;
+	height: 80px;
+	background: linear-gradient(135deg, #10b981, #059669);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto 1.5rem;
+	animation: otpSuccessPulse 2s ease-in-out infinite;
+}
+
+.otp_success_icon {
+	font-size: 2rem;
+	color: #ffffff;
+	animation: otpSuccessBounce 1s ease-in-out;
+}
+
+@keyframes otpSuccessPulse {
+	0%,
+	100% {
+		transform: scale(1);
+		box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+	}
+	50% {
+		transform: scale(1.05);
+		box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+	}
+}
+
+@keyframes otpSuccessBounce {
+	0% {
+		transform: scale(0);
+	}
+	50% {
+		transform: scale(1.2);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+
+.otp_success_message {
+	font-size: 1.1rem;
+	color: #ffffff;
+	font-weight: 500;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.otp_custom_loader {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+}
+
+.otp_loader_ring {
+	width: 60px;
+	height: 60px;
+	border: 4px solid rgba(255, 255, 255, 0.2);
+	border-top: 4px solid #667eea;
+	border-radius: 50%;
+	animation: otpSpin 1s linear infinite;
+}
+
+.otp_loader_text {
+	color: #ffffff;
+	font-size: 1rem;
+	font-weight: 500;
+	letter-spacing: 0.05em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.otp_wrapper {
+		padding: 1rem;
+		max-width: 100%;
+	}
+
+	.otp_card_modern {
+		padding: 2rem 1.5rem;
+		border-radius: 20px;
+	}
+
+	.otp_title {
+		font-size: 1.75rem;
+	}
+
+	.otp_subtitle {
+		font-size: 0.9rem;
+	}
+
+	.otp_logo_image {
+		max-width: 150px;
+	}
+
+	.otp_inputs_container {
+		gap: 0.5rem;
+	}
+
+	.otp_input {
+		width: 3rem;
+		height: 3rem;
+		font-size: 1.1rem;
+	}
+
+	.otp_submit_button {
+		height: 3rem;
+		font-size: 0.9rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.otp_card_modern {
+		padding: 1.5rem 1rem;
+		border-radius: 16px;
+	}
+
+	.otp_title {
+		font-size: 1.5rem;
+	}
+
+	.otp_subtitle {
+		font-size: 0.85rem;
+	}
+
+	.otp_logo_image {
+		max-width: 120px;
+	}
+
+	.otp_inputs_container {
+		gap: 0.375rem;
+	}
+
+	.otp_input {
+		width: 2.75rem;
+		height: 2.75rem;
+		font-size: 1.1rem;
+	}
+
+	.otp_back_button {
+		font-size: 0.8rem;
+		padding: 0.5rem 0.75rem;
+	}
+
+	.otp_shield_icon {
+		font-size: 2.5rem;
+	}
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+	.otp_card_modern {
+		border: 2px solid #ffffff;
+		background: rgba(0, 0, 0, 0.8);
+	}
+
+	.otp_input {
+		border: 2px solid rgba(255, 255, 255, 0.5);
+	}
+
+	.otp_input.focused {
+		border-color: #ffffff;
+	}
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+	* {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+	.otp_main_container {
+		background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+	}
+
+	.otp_card_modern {
+		background: rgba(255, 255, 255, 0.05);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+	}
+}

@@ -1,0 +1,80 @@
+.Your-name-tagg-Here {
+  font-weight: 500;
+}
+.Your-name-main-sec-divv {
+  width: 95%;
+}
+.AddressAuto_divvv {
+  margin-left: 0rem;
+}
+.autocomplete-dropdown-container {
+  width: 360px;
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1;
+}
+.input-feild-Of-address {
+  width: 311px;
+  height: 40px;
+  border: 1px solid #dbdde2;
+  border-radius: 6px;
+  outline: none;
+  padding-left: 20px;
+  box-sizing: border-box;
+}
+.ADD_game_main_divv {
+  padding: 1rem;
+  padding-left: 2rem;
+}
+.Text_area_main_span {
+  background: #ffffff;
+  outline: none;
+  border: 1px solid #d1d1d1 !important;
+  border-radius: 4px;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.mastu-to-eroor {
+  color: red;
+  font-weight: bold;
+}
+.All_sapn_onee_radio {
+  display: flex;
+  align-items: center;
+  gap: 9rem;
+}
+.Game_second_div {
+  display: flex;
+  width: 100%;
+}
+.Middle_section_divv {
+  display: flex;
+  gap: 3rem;
+}
+input[type="checkbox"] {
+  border: 0px;
+  width: 25px;
+  height: 1em;
+  color: red !important;
+}
+@media screen and (max-width: 540px) {
+  .Text_area_main_span {
+    width: 100%;
+  }
+  .input-feild-Of-address {
+    width: 250px;
+  }
+  .three-ones {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hr-tag-dashboardes {
+    display: none;
+  }
+}
